@@ -284,6 +284,14 @@ header nav a:focus-visible {
     margin-bottom: 20px;
 }
 
+.spotify-player {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    border: 0;
+    border-radius: 12px;
+}
+
 #kompetenser {
     padding: 80px 10%;
 }
@@ -405,7 +413,6 @@ header nav a:focus-visible {
     grid-area: meddelande;
 }
 
-#musik-link,
 #kontakt button {
     padding: 12px 24px;
     background-color: #4b657d;
@@ -423,14 +430,12 @@ header nav a:focus-visible {
     grid-area: knapp;
 }
 
-#musik-link:hover,
 #kontakt button:hover {
     background-color: #456f8d;
     transform: translateY(-2px) scale(1.02);
 }
 
-#kontakt button:focus-visible,
-#musik-link:focus-visible {
+#kontakt button:focus-visible {
     outline: 2px solid #75b9d8;
     outline-offset: 5px;
 }
